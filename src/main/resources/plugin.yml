@@ -1,0 +1,4 @@
+name: EasyGapple
+version: 1.0
+main: com.example.easygapple.EasyGapple
+api-version: '1.21'
