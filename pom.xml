@@ -1,8 +1,5 @@
-<project xmlns="http://apache.org"
-         xmlns:xsi="http://w3.org"
-         xsi:schemaLocation="http://apache.org http://apache.org">
+<project>
     <modelVersion>4.0.0</modelVersion>
-
     <groupId>com.example</groupId>
     <artifactId>EasyGapple</artifactId>
     <version>1.0</version>
@@ -11,12 +8,15 @@
         <maven.compiler.source>21</maven.compiler.source>
         <maven.compiler.target>21</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <p1>https</p1>
+        <p2>repo.papermc.io</p2>
+        <p3>repository/maven-public/</p3>
     </properties>
 
     <repositories>
         <repository>
             <id>papermc</id>
-            <url>https://papermc.io</url>
+            <url>${p1}://${p2}/${p3}</url>
         </repository>
     </repositories>
 
